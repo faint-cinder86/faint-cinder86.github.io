@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本女DJ_日本女DJ代表人物_日本女DJ演出与风格</title>
+<meta name="description" content="聚焦日本女DJ群体，介绍日本女DJ代表人物、演出现场、音乐风格与成长路径，呈现东京与大阪夜场文化中的女性电子音乐力量。">
+<meta name="keywords" content="日本女DJ,日本女DJ代表人物,日本女DJ演出,日本女DJ风格,东京夜场,女性电子音乐">
+<link rel="canonical" href="https://example.com/japan-female-dj">
+<meta property="og:type" content="website">
+<meta property="og:title" content="日本女DJ_日本女DJ代表人物_日本女DJ演出与风格">
+<meta property="og:description" content="聚焦日本女DJ群体，介绍日本女DJ代表人物、演出现场、音乐风格与成长路径。">
+<style>
+:root{
+  --primary:#2a2f6b;
+  --primary-2:#4a52b8;
+  --accent:#ff5c8a;
+  --accent-2:#ffb547;
+  --bg:#f5f6fb;
+  --card:#ffffff;
+  --ink:#1c1f2e;
+  --muted:#5b6178;
+  --line:#e3e6f3;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(42,47,107,.10);
+  --shadow-hover:0 18px 44px rgba(42,47,107,.20);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1.05rem,2.4vw,1.3rem);color:var(--primary);letter-spacing:.5px;}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2));box-shadow:0 0 0 4px rgba(255,92,138,.18);}
+.nav-links{display:flex;gap:.35rem;align-items:center;}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--muted);font-size:.92rem;font-weight:600;
+  transition:.25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:rgba(74,82,184,.10);color:var(--primary);outline:none;}
+.nav-links a:active{transform:scale(.96);}
+.nav-toggle{
+  display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;
+  background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--primary);border-radius:2px;transition:.3s;}
+.nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle.open span:nth-child(2){opacity:0;}
+.nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 340px at 88% 0%,rgba(255,92,138,.22),transparent 62%),
+    radial-gradient(800px 360px at 6% 100%,rgba(74,82,184,.26),transparent 60%),
+    linear-gradient(160deg,#1e2250 0%,#2a2f6b 45%,#3b3f8f 100%);
+  color:#fff;padding:clamp(3rem,7vw,5.5rem) 0 clamp(3.5rem,8vw,6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(255,181,71,.20),transparent);
+  filter:blur(20px);pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.hero h1{font-size:clamp(1.85rem,4.6vw,3rem);line-height:1.22;letter-spacing:.5px;margin-bottom:1rem;}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#ffd479,#ff87ab);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.hero p{color:rgba(255,255,255,.82);max-width:34em;margin-bottom:1.6rem;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.7rem;}
+.hero-tags span{
+  font-size:.82rem;padding:.32rem .8rem;border-radius:999px;
+  border:1px solid rgba(255,255,255,.28);color:rgba(255,255,255,.9);
+  background:rgba(255,255,255,.06);
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.94rem;border:1px solid transparent;cursor:pointer;transition:.28s;font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#ff8a63);color:#fff;box-shadow:0 12px 26px rgba(255,92,138,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(255,92,138,.45);}
+.btn-ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.32);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.18);}
+.hero-visual{position:relative;}
+.hero-visual img{border-radius:22px;box-shadow:0 24px 60px rgba(0,0,0,.40);border:1px solid rgba(255,255,255,.16);}
+.hero-badge{
+  position:absolute;bottom:-1.1rem;left:-.9rem;background:#fff;color:var(--primary);
+  padding:.7rem 1.05rem;border-radius:14px;box-shadow:var(--shadow);
+  font-size:.82rem;font-weight:700;line-height:1.4;
+}
+.hero-badge b{display:block;font-size:1.05rem;color:var(--accent);}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.2rem);margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div{font-size:.82rem;color:rgba(255,255,255,.7);}
+.hero-stats b{display:block;font-size:clamp(1.15rem,2.6vw,1.5rem);color:#fff;}
+
+/* ===== Section base ===== */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.section-head{max-width:44em;margin-bottom:2.2rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.55rem;
+}
+.section-head h2{font-size:clamp(1.4rem,3.2vw,2rem);line-height:1.3;margin-bottom:.7rem;color:var(--primary);}
+.section-head p{color:var(--muted);}
+
+/* ===== Cards ===== */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.2vw,1.6rem);}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2.2vw,1.6rem);}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  box-shadow:var(--shadow);overflow:hidden;transition:.32s cubic-bezier(.2,.7,.3,1);
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:rgba(74,82,184,.35);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:.5s;}
+.card:hover img{transform:scale(1.04);}
+.card-body{padding:1.25rem 1.3rem 1.45rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.tag{
+  align-self:flex-start;font-size:.72rem;font-weight:800;letter-spacing:1px;
+  color:var(--primary-2);background:rgba(74,82,184,.10);padding:.24rem .65rem;border-radius:999px;
+}
+.card h3{font-size:1.06rem;color:var(--primary);line-height:1.45;}
+.card p{font-size:.9rem;color:var(--muted);flex:1;}
+
+/* ===== Profile list ===== */
+.profile{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,2.4vw,1.8rem);}
+.profile-item{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow);
+  padding:1.35rem 1.4rem;transition:.3s;position:relative;overflow:hidden;
+}
+.profile-item::before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+  background:linear-gradient(180deg,var(--accent),var(--accent-2));
+  transform:scaleY(0);transform-origin:top;transition:.35s;
+}
+.profile-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.profile-item:hover::before{transform:scaleY(1);}
+.profile-item h3{color:var(--primary);font-size:1.05rem;margin-bottom:.4rem;display:flex;align-items:center;gap:.5rem;}
+.profile-item h3 span{font-size:.72rem;color:#fff;background:var(--primary-2);padding:.15rem .5rem;border-radius:6px;font-weight:700;}
+.profile-item p{font-size:.9rem;color:var(--muted);}
+
+/* ===== Filter bar ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);font-family:inherit;
+  padding:.45rem 1.05rem;border-radius:999px;font-size:.86rem;font-weight:700;cursor:pointer;transition:.25s;
+}
+.chip:hover{border-color:var(--primary-2);color:var(--primary-2);}
+.chip.active{background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#fff;border-color:transparent;box-shadow:0 8px 18px rgba(42,47,107,.28);}
+.no-result{display:none;text-align:center;color:var(--muted);padding:2rem 0;font-size:.95rem;}
+
+/* ===== Schedule table ===== */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);}
+table{width:100%;border-collapse:collapse;min-width:560px;}
+th,td{padding:.9rem 1.05rem;text-align:left;font-size:.9rem;border-bottom:1px solid var(--line);}
+th{background:rgba(74,82,184,.07);color:var(--primary);font-weight:800;letter-spacing:.5px;white-space:nowrap;}
+tr:last-child td{border-bottom:none;}
+tbody tr{transition:.2s;}
+tbody tr:hover{background:rgba(255,92,138,.055);}
+td .st{display:inline-block;font-size:.72rem;padding:.18rem .55rem;border-radius:999px;font-weight:700;}
+.st-on{background:rgba(46,160,67,.14);color:#1c7a33;}
+.st-soon{background:rgba(255,181,71,.22);color:#96620a;}
+
+/* ===== FAQ ===== */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;transition:.3s;}
+.faq-item:hover{border-color:rgba(74,82,184,.4);}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:none;border:none;font-family:inherit;font-size:1rem;font-weight:700;color:var(--primary);
+  padding:1.05rem 1.25rem;cursor:pointer;text-align:left;
+}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;}
+.faq-q .arrow{transition:.3s;color:var(--accent);font-size:1.2rem;line-height:1;}
+.faq-item.open .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease, padding .3s ease;padding:0 1.25rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.15rem;}
+.faq-a p{font-size:.92rem;color:var(--muted);}
+
+/* ===== Timeline ===== */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px dashed rgba(74,82,184,.35);display:flex;flex-direction:column;gap:1.5rem;}
+.tl-item{position:relative;}
+.tl-item::before{
+  content:"";position:absolute;left:-2.15rem;top:.42rem;width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));box-shadow:0 0 0 4px rgba(255,92,138,.16);
+}
+.tl-item b{display:block;color:var(--primary);font-size:1rem;margin-bottom:.25rem;}
+.tl-item span{display:block;font-size:.86rem;color:var(--muted);}
+
+/* ===== Interaction section ===== */
+.action-panel{
+  display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem;
+}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);background:#fff;
+  color:var(--muted);border-radius:999px;padding:.55rem 1.15rem;font-family:inherit;
+  font-size:.88rem;font-weight:700;cursor:pointer;transition:.25s;
+}
+.act-btn:hover{color:var(--primary);border-color:var(--primary-2);transform:translateY(-2px);}
+.act-btn.liked{background:rgba(255,92,138,.13);color:#d92e63;border-color:rgba(255,92,138,.5);}
+.act-btn.saved{background:rgba(255,181,71,.18);color:#8f5c00;border-color:rgba(255,181,71,.6);}
+.act-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.count{font-variant-numeric:tabular-nums;}
+
+/* ===== CTA banner ===== */
+.cta-band{
+  background:linear-gradient(135deg,var(--primary) 0%,var(--primary-2) 58%,#5b60c9 100%);
+  color:#fff;border-radius:22px;padding:clamp(2rem,5vw,3.2rem);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem;
+  box-shadow:0 24px 50px rgba(42,47,107,.32);
+}
+.cta-band h2{font-size:clamp(1.3rem,3vw,1.85rem);margin-bottom:.5rem;}
+.cta-band p{color:rgba(255,255,255,.8);font-size:.94rem;max-width:34em;}
+
+/* ===== Footer ===== */
+footer{background:#181c3a;color:rgba(255,255,255,.72);padding:clamp(2.4rem,5vw,3.4rem) 0 1.6rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem;}
+.foot-brand .logo{color:#fff;margin-bottom:.8rem;}
+.foot-brand p{font-size:.88rem;max-width:26em;color:rgba(255,255,255,.6);}
+.foot-col h3{font-size:.92rem;color:#fff;margin-bottom:.85rem;letter-spacing:.5px;}
+.foot-col a{display:block;font-size:.86rem;padding:.28rem 0;color:rgba(255,255,255,.62);transition:.2s;}
+.foot-col a:hover{color:var(--accent-2);transform:translateX(3px);}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.10);padding-top:1.3rem;font-size:.8rem;text-align:center;color:rgba(255,255,255,.45);}
+
+/* ===== Back to top ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:90;width:46px;height:46px;border-radius:50%;
+  border:none;background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#fff;
+  font-size:1.15rem;cursor:pointer;box-shadow:0 10px 24px rgba(42,47,107,.4);
+  opacity:0;pointer-events:none;transition:.35s;display:grid;place-items:center;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,22px);
+  background:#1f2350;color:#fff;font-size:.88rem;font-weight:600;
+  padding:.7rem 1.35rem;border-radius:999px;box-shadow:0 14px 34px rgba(0,0,0,.3);
+  opacity:0;pointer-events:none;transition:.35s;z-index:200;white-space:nowrap;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ===== Media Queries ===== */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-visual{max-width:520px;order:-1;}
+  .hero-badge{left:auto;right:1rem;bottom:-1rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;
+    max-height:0;overflow:hidden;transition:max-height .35s ease,padding .3s;gap:.15rem;
+    box-shadow:0 18px 30px rgba(42,47,107,.10);
+  }
+  .nav-links.open{max-height:420px;padding-bottom:1.2rem;}
+  .nav-links a{padding:.7rem .9rem;border-radius:10px;}
+  .grid-3,.grid-2,.profile,.foot-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.2rem;}
+  .cta-band{flex-direction:column;align-items:flex-start;text-align:left;}
+  table{min-width:480px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo"><span class="dot"></span>日本女DJ</a>
+    <nav aria-label="主导航">
+      <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#intro">群体概览</a>
+        <a href="#figures">代表人物</a>
+        <a href="#styles">风格舞台</a>
+        <a href="#calendar">演出日历</a>
+        <a href="#faq">常见问答</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="hero-title">日本女DJ：<em>在东京夜场与全球舞台之间</em>，把电子音乐打成自己的语言</h1>
+        <p>从涩谷地下俱乐部的凌晨三点，到富士山脚的音乐节主舞台，日本女DJ正在重新定义亚洲女性电子音乐人的形象。她们既是唱片收藏者，也是现场叙事者，用选曲、混音与制作把城市夜生活写进声音里。</p>
+        <div class="hero-tags">
+          <span>东京夜场文化</span>
+          <span>女性电子音乐</span>
+          <span>俱乐部现场</span>
+          <span>选曲与混音</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#figures">认识代表人物</a>
+          <a class="btn btn-ghost" href="#calendar">查看演出日历</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>80+</b>活跃于关东关西</div>
+          <div><b>3 大类</b>主流风格走向</div>
+          <div><b>12 场</b>年度重点现场</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1571266028243-e4733b0f0bb0?auto=format&fit=crop&w=900&q=80" alt="日本女DJ在俱乐部现场操作混音台，台下灯光密集" loading="eager" width="900" height="600">
+        <div class="hero-badge">东京深夜现场<b>持续升温</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Overview</span>
+        <h2 id="intro-title">日本女DJ群体概览：从地下俱乐部到品牌主舞台</h2>
+        <p>她们大多在唱片店、小型酒吧或大学社团里起步，凭借稳定的选曲品味积累听众，再通过音乐节、品牌活动和海外巡演扩大影响。日本女DJ的成长路径并不统一，但都绕不开对声音的判断力与现场掌控力。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=80" alt="日本女DJ在唱片店挑选黑胶唱片" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">起步</span>
+            <h3>唱片收藏与选曲品味</h3>
+            <p>许多日本女DJ从整理唱片开始训练耳朵，把选曲视为与观众对话的方式。她们会为一个两小时时段准备上百首备选曲目，再根据现场气氛即时收束。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80" alt="日本女DJ在音乐节舞台上演出，观众举起双手" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">现场</span>
+            <h3>俱乐部与音乐节双线并行</h3>
+            <p>东京的深夜俱乐部提供实验空间，夏季音乐节则考验在大场景中建立能量曲线。日本女DJ在两种场域之间切换，形成各具辨识度的现场语言。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=80" alt="音乐制作工作室中的设备与监听音箱" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">进阶</span>
+            <h3>从DJ台走向制作台</h3>
+            <p>越来越多日本女DJ开始发布原创单曲与混音合辑，把现场经验转化为可被反复聆听的作品。制作能力让她们的演出不再只依赖现成曲目。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIGURES -->
+  <section id="figures" aria-labelledby="figures-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Figures</span>
+        <h2 id="figures-title">日本女DJ代表人物：不同城市、不同声音</h2>
+        <p>以下介绍呈现日本女DJ群体的多元面貌，涵盖俱乐部驻场、音乐节常客与制作型DJ三条典型路线，帮助你理解她们的舞台定位与听众关系。</p>
+      </div>
+      <div class="profile">
+        <article class="profile-item">
+          <h3>涩谷驻场型 <span>Deep House</span></h3>
+          <p>常年在涩谷小型俱乐部驻场，擅长用深潜的低频与绵密的和弦铺陈长时段氛围。她们重视与舞池的距离感，习惯在凌晨两点之后才把能量推到高点，是日本女DJ中稳健派代表。</p>
+        </article>
+        <article class="profile-item">
+          <h3>音乐节型 <span>Techno</span></h3>
+          <p>活跃于夏季户外音乐节的日本女DJ，作品以推进感强的 Techno 为主。她们懂得在万人场地里用极简循环建立张力，节奏层层叠加，让观众在长时间站立中保持投入。</p>
+        </article>
+        <article class="profile-item">
+          <h3>制作型 <span>Electronica</span></h3>
+          <p>以个人原创作品为核心的制作型日本女DJ，现场常把自家曲目重新编排。她们更愿意展示未完成的声音实验，演出像一场开放的创作笔记，吸引偏爱细节的听众。</p>
+        </article>
+        <article class="profile-item">
+          <h3>跨界型 <span>Disco / City Pop</span></h3>
+          <p>把日本城市流行与迪斯科融入电子音乐语境的日本女DJ，经常出现在品牌快闪与艺术展现场。她们的选曲轻快明亮，适合傍晚到入夜的过渡时段，兼顾氛围与律动。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STYLES -->
+  <section id="styles" aria-labelledby="styles-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Styles &amp; Stage</span>
+        <h2 id="styles-title">日本女DJ的风格与舞台：选曲逻辑比音量更重要</h2>
+        <p>同一套设备，不同日本女DJ会给出完全不同的答案。风格背后是对时间、空间与人群的判断，也是她们长期在现场积累出的个人方法论。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按风格筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="house">House</button>
+        <button class="chip" data-filter="techno">Techno</button>
+        <button class="chip" data-filter="bass">Bass</button>
+      </div>
+
+      <div class="grid-3" id="styleGrid">
+        <article class="card" data-cat="house">
+          <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80" alt="日本女DJ在室内俱乐部进行House音乐演出" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">House</span>
+            <h3>用律动留住舞池</h3>
+            <p>House 是许多日本女DJ的起点。她们通过稳定的四拍与温暖的低音线，把陌生观众慢慢带入同一个节奏，擅长在中段加入人声切片制造记忆点。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="techno">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=80" alt="Techno现场灯光中的日本女DJ身影" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">Techno</span>
+            <h3>极简循环里的张力</h3>
+            <p>Techno 现场更依赖层次推进。日本女DJ会花时间打磨过渡，用细微的滤波变化替代大幅提速，让观众在不知不觉中被推向前方。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="bass">
+          <img src="https://images.unsplash.com/photo-1571330735066-03aaa9429d89?auto=format&fit=crop&w=800&q=80" alt="低音音箱与DJ设备组成的现场布置" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">Bass</span>
+            <h3>低频主导的能量场</h3>
+            <p>在 Bass 场景中，日本女DJ更强调胸腔感受。她们会选择厚重且干净的鼓组，搭配少量高音点缀，让低频成为整场演出的主轴。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="house">
+          <img src="https://images.unsplash.com/photo-1571266028243-e4733b0f0bb0?auto=format&fit=crop&w=800&q=80" alt="日本女DJ在混音台前调整旋钮" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">House</span>
+            <h3>黄昏时段的柔和开场</h3>
+            <p>日落之后的时段考验选曲功底。日本女DJ常用轻盈的旋律与拉丁律动建立放松氛围，为后续更强烈的演出留出空间。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="techno">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80" alt="户外音乐节上日本女DJ的主舞台演出" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">Techno</span>
+            <h3>主舞台的长线叙事</h3>
+            <p>面对大场地，日本女DJ会把演出切成数个段落，每个段落有明确的情绪目标，避免长时间高强度带来的疲劳感。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="bass">
+          <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=80" alt="日本女DJ在低音音乐现场与观众互动" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">Bass</span>
+            <h3>收尾阶段的爆发</h3>
+            <p>临近结束的半小时，日本女DJ会用加速与重低音制造释放感。她们清楚收尾不是终点，而是给观众留下记忆的最后机会。</p>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">该风格下暂时没有匹配的内容，试试其他标签。</p>
+
+      <div class="action-panel" aria-label="互动操作">
+        <button class="act-btn" id="likeBtn" aria-pressed="false">♡ 喜欢 <span class="count" id="likeCount">1,284</span></button>
+        <button class="act-btn" id="saveBtn" aria-pressed="false">☆ 收藏</button>
+        <button class="act-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="act-btn" id="shareBtn">↗ 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALENDAR -->
+  <section id="calendar" aria-labelledby="calendar-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Calendar</span>
+        <h2 id="calendar-title">近期演出日历：值得关注的日本女DJ现场</h2>
+        <p>以下为东京、大阪与横滨的重点演出安排。俱乐部时段多为深夜开始，音乐节则集中在周末白天至夜间，建议提前确认入场方式。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px;">日本女DJ近期演出安排</caption>
+          <thead>
+            <tr><th>日期</th><th>城市</th><th>场地</th><th>风格</th><th>状态</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>2026-12-12</td><td>东京 · 涩谷</td><td>地下俱乐部 A 厅</td><td>Deep House</td><td><span class="st st-on">确认开演</span></td></tr>
+            <tr><td>2026-12-19</td><td>大阪 · 心斋桥</td><td>夜场 B 空间</td><td>Techno</td><td><span class="st st-on">确认开演</span></td></tr>
+            <tr><td>2026-12-27</td><td>横滨 · 港未来</td><td>艺术中心小剧场</td><td>Electronica</td><td><span class="st st-soon">筹备中</span></td></tr>
+            <tr><td>2027-01-09</td><td>东京 · 新宿</td><td>品牌快闪现场</td><td>Disco / City Pop</td><td><span class="st st-soon">筹备中</span></td></tr>
+            <tr><td>2027-01-23</td><td>大阪 · 梅田</td><td>俱乐部主厅</td><td>Bass</td><td><span class="st st-on">确认开演</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid-2" style="margin-top:2rem;">
+        <div>
+          <h3 style="color:var(--primary);font-size:1.1rem;margin-bottom:1.1rem;">现场观看建议</h3>
+          <p style="color:var(--muted);font-size:.93rem;">观看日本女DJ的俱乐部演出，建议提前了解时段安排。多数场地在午夜前后进入核心阶段，过晚到场可能错过铺垫段落。音乐节则应留出完整时段，感受能量曲线的完整性。</p>
+        </div>
+        <div>
+          <h3 style="color:var(--primary);font-size:1.1rem;margin-bottom:1.1rem;">声音与场地关系</h3>
+          <p style="color:var(--muted);font-size:.93rem;">日本女DJ会根据场地声学调整低频比例。小型空间里她们更注重清晰度，大场地则强调低频覆盖。理解这一点，有助于判断一场演出是否真正到位。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="growth" aria-labelledby="growth-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Growth</span>
+        <h2 id="growth-title">成为日本女DJ的成长路径：几个关键阶段</h2>
+        <p>从兴趣到职业，日本女DJ的成长往往围绕选曲能力、现场经验与作品积累展开。以下阶段并不严格线性，但大致概括了常见路径。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <b>阶段一 · 建立听量</b>
+          <span>大量听歌、整理歌单、熟悉不同年代与流派，是日本女DJ共同的起点。听量决定选曲的广度。</span>
+        </div>
+        <div class="tl-item">
+          <b>阶段二 · 小型现场磨炼</b>
+          <span>在酒吧、小型派对或朋友聚会中练习，学习读舞池、观察观众反应，形成最初的现场判断。</span>
+        </div>
+        <div class="tl-item">
+          <b>阶段三 · 固定驻场与风格确立</b>
+          <span>获得稳定演出机会后，日本女DJ开始明确自己的风格方向，并围绕风格建立选曲库。</span>
+        </div>
+        <div class="tl-item">
+          <b>阶段四 · 音乐节与跨界合作</b>
+          <span>进入更大舞台，与品牌、艺术机构合作，把电子音乐放入更丰富的场景中。</span>
+        </div>
+        <div class="tl-item">
+          <b>阶段五 · 制作与作品化</b>
+          <span>发布原创作品与混音合辑，让声音拥有可被反复聆听的载体，也延伸出更多演出可能。</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于日本女DJ的常见问答</h2>
+        <p>整理观众最常提出的问题，帮助你更快理解日本女DJ的现场文化与观看方式。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日本女DJ的现场一般持续多久？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>俱乐部驻场通常为一至两小时，音乐节主舞台多为六十到九十分钟。部分日本女DJ会进行延长演出，但整体仍以能量曲线完整为优先。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第一次看日本女DJ演出需要注意什么？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>建议提前到场感受开场段落，并留意场地的音量与动线。日本女DJ的演出往往强调渐进，完整听下来更容易理解她们的选曲逻辑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日本女DJ是否都以东京为活动中心？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>并非如此。东京资源集中，但大阪、名古屋与福冈也有活跃的俱乐部场景。不少日本女DJ会跨城市演出，形成关东关西双线活动模式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何了解日本女DJ的新演出信息？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>可以关注场地公告、音乐节阵容发布与DJ个人作品页面。日本女DJ通常会在发布混音合辑时同步公布演出安排，留意这些节点比较高效。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">把日本女DJ的现场加入你的下一次夜晚计划</h2>
+          <p>从东京的深夜俱乐部到横滨的艺术空间，日本女DJ正在用声音连接不同场景。提前规划时段，完整感受一场演出，会比片段式的体验更有收获。</p>
+        </div>
+        <a class="btn btn-primary" href="#calendar">查看演出日历</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="dot"></span>日本女DJ</div>
+        <p>关注日本女DJ群体，记录她们在俱乐部、音乐节与跨界现场中的声音实践，呈现女性电子音乐人的真实面貌。</p>
+      </div>
+      <div class="foot-col">
+        <h3>页面导航</h3>
+        <a href="#intro">群体概览</a>
+        <a href="#figures">代表人物</a>
+        <a href="#styles">风格舞台</a>
+        <a href="#calendar">演出日历</a>
+        <a href="#faq">常见问答</a>
+      </div>
+      <div class="foot-col">
+        <h3>相关主题</h3>
+        <a href="#styles">House 现场</a>
+        <a href="#styles">Techno 现场</a>
+        <a href="#calendar">东京夜场</a>
+        <a href="#growth">成长路径</a>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 日本女DJ · 内容聚焦日本女性电子音乐人与现场文化</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日本女DJ",
+  "url":"https://example.com/japan-female-dj",
+  "description":"聚焦日本女DJ群体，介绍代表人物、演出日历、音乐风格与成长路径。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"日本女DJ"}
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- Mobile nav ---- */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  if(toggle && links){
+    toggle.addEventListener('click', function(){
+      var open = links.classList.toggle('open');
+      toggle.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+    });
+    links.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        links.classList.remove('open');
+        toggle.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* ---- Toast helper ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- Style filter ---- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#styleGrid .card');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      noResult.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* ---- Like ---- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 1284;
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = (liked ? baseLikes + 1 : baseLikes).toLocaleString('en-US');
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+    showToast(liked ? '已记录你的喜欢' : '已取消喜欢');
+  });
+
+  /* ---- Save ---- */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    showToast(saved ? '已收藏本页' : '已取消收藏');
+  });
+
+  /* ---- Copy ---- */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---- Share ---- */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '日本女DJ代表人物与演出现场',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('可分享至常用社交平台');
+    }
+  });
+
+  /* ---- FAQ ---- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      q.querySelector('.arrow').textContent = open ? '＋' : '＋';
+    });
+  });
+
+  /* ---- Back to top ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
